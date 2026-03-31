@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Status | VK Live</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mesh-gradient"></div>
+    <div class="glow-orb" id="orb-1"></div>
+    
+    <main class="container">
+        <a href="index.html" class="back-btn">
+            <span>&larr;</span> Back to Hub
+        </a>
+
+        <section class="sub-page">
+            <header>
+                <h1>SYSTEM STATUS</h1>
+                <p>Real-time monitor of VK Live core infrastructure and peripheral services.</p>
+            </header>
+
+            <div class="status-grid">
+                <div class="status-item">
+                    <div class="status-indicator"></div>
+                    <div>
+                        <h3>Cloudflare Pages Edge</h3>
+                        <p>Global network is operational. Latency: 24ms.</p>
+                    </div>
+                </div>
+                <div class="status-item">
+                    <div class="status-indicator"></div>
+                    <div>
+                        <h3>VK AI Engine</h3>
+                        <p>Neural processing units at 100% health.</p>
+                    </div>
+                </div>
+                <div class="status-item">
+                    <div class="status-indicator"></div>
+                    <div>
+                        <h3>Identity Vault</h3>
+                        <p>Authentication and identity services healthy.</p>
+                    </div>
+                </div>
+                <div class="status-item">
+                    <div class="status-indicator"></div>
+                    <div>
+                        <h3>DevTracker API</h3>
+                        <p>Operational security monitoring active.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-logo">
+                <img src="assets/cloudflare-pages.svg" alt="Cloudflare Pages">
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

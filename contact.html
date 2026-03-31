@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact VK | VK Live Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mesh-gradient"></div>
+    <div class="glow-orb" id="orb-1"></div>
+    
+    <main class="container">
+        <a href="index.html" class="back-btn">
+            <span>&larr;</span> Back to Hub
+        </a>
+
+        <section class="sub-page">
+            <header>
+                <h1>CONTACT VK</h1>
+                <p>Initiate a secure transmission to the VK Command Center. All messages are prioritized by technical relevance.</p>
+            </header>
+
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Transmission Received.'); window.location.href='index.html';">
+                <div class="form-group">
+                    <label>Identity / Email Address</label>
+                    <input type="email" placeholder="Enter your email address" required>
+                </div>
+                <div class="form-group">
+                    <label>Transmission Subject</label>
+                    <input type="text" placeholder="General / Security Vulnerability / Collaboration" required>
+                </div>
+                <div class="form-group">
+                    <label>Message Payload</label>
+                    <textarea rows="8" placeholder="Enter your transmission payload..." required></textarea>
+                </div>
+                <button type="submit" class="filter-btn">Transmit Message</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 VK Live. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

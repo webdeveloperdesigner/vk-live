@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VK Live | Welcome to the Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="india-map-bg"></div>
+
+    <main class="container">
+        <header class="hero">
+            <div class="subtitle">Example project</div>
+            <h1>Welcome to VK Live</h1>
+            <p>Explore high-fidelity engineering projects and tactical demonstrations deployed across the global edge
+                network.</p>
+
+            <div class="quick-access">
+                <a href="contact.html" class="access-link">
+                    <img src="assets/terminal.svg" alt="Terminal" width="20" style="filter: invert(1);">
+                    Wrangler CLI
+                </a>
+                <a href="status.html" class="access-link">
+                    <img src="assets/cloud-upload.svg" alt="Upload" width="20" style="filter: invert(1);">
+                    Dashboard
+                </a>
+            </div>
+
+            <a href="#hub-start" class="btn-explore">Explore Projects</a>
+        </header>
+
+        <section id="hub-start" class="hub-intro">
+            <h2>Project Matrix</h2>
+            <nav class="filters">
+                <button class="filter-btn active" data-filter="all">All Modules</button>
+                <button class="filter-btn" data-filter="dev">Development</button>
+                <button class="filter-btn" data-filter="ai">Intelligence</button>
+                <button class="filter-btn" data-filter="identity">Identity</button>
+                <button class="filter-btn" data-filter="security">Security</button>
+            </nav>
+        </section>
+
+        <section class="project-matrix">
+            <!-- Direct Upload -->
+            <a href="#" class="project-card cat-dev" data-category="dev">
+                <div class="card-header">
+                    <span class="status-badge status-live">Live</span>
+                    <img src="assets/cloud-upload.svg" alt="Upload" width="24">
+                </div>
+                <div class="card-content">
+                    <h2>Direct Upload</h2>
+                    <p>High-speed asset deployment to the Cloudflare edge.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-tag">Cloudflare</span>
+                    <span class="tech-tag">Edge</span>
+                </div>
+            </a>
+
+            <!-- Identity Matrix -->
+            <div class="project-card cat-identity" data-category="identity">
+                <div class="card-header">
+                    <span class="status-badge status-live">Active</span>
+                    <img src="assets/terminal.svg" alt="Identity" width="24">
+                </div>
+                <div class="card-content">
+                    <h2>Identity Matrix</h2>
+                    <p>Sovereign Developer HUD (v7.0.2). Tactical identity system.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">HUD</span>
+                </div>
+            </div>
+
+            <!-- Health Pulse -->
+            <div class="project-card cat-ai" data-category="ai">
+                <div class="card-header">
+                    <span class="status-badge status-beta">Beta</span>
+                    <img src="assets/terminal.svg" alt="AI" width="24">
+                </div>
+                <div class="card-content">
+                    <h2>Health Pulse</h2>
+                    <p>AI-driven healthcare diagnostics and predictive analysis.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">ML</span>
+                </div>
+            </div>
+
+            <!-- DevTracker -->
+            <div class="project-card cat-security" data-category="security">
+                <div class="card-header">
+                    <span class="status-badge status-wip">WIP</span>
+                    <img src="assets/terminal.svg" alt="Security" width="24">
+                </div>
+                <div class="card-content">
+                    <h2>DevTracker</h2>
+                    <p>Operational security monitoring and historical reports.</p>
+                </div>
+                <div class="card-footer">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">SecOps</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <div class="footer-grid">
+                <div class="footer-col brand">
+                    <h3>VK Live</h3>
+                    <p>High-fidelity engineering projects and tactical demonstrations deployed across the global edge network.</p>
+                    <div class="identity-badge">Sovereign Identity v7.0</div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="status.html">System Status</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="tc.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="security.html">Security Protocol</a></li>
+                        <li><a href="contact.html">Contact Terminal</a></li>
+                        <li><a href="coming-soon.html">Stealth Modules</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-logos">
+                    <a href="https://railway.app/" target="_blank"><img src="assets/railway.png" alt="Railway"></a>
+                    <a href="https://www.netlify.com/" target="_blank"><img src="assets/Netlify_Logo_0.svg" alt="Netlify"></a>
+                    <a href="https://render.com/" target="_blank"><img src="assets/render.svg" alt="Render"></a>
+                    <a href="https://vercel.com/" target="_blank"><img src="assets/vercel.svg" alt="Vercel"></a>
+                    <a href="https://www.pythonanywhere.com/" target="_blank"><img src="assets/PythonAnywhere Symbol SVG.svg" alt="PythonAnywhere"></a>
+                    <a href="https://pages.cloudflare.com/" target="_blank"><img src="assets/cloudflare-pages.svg" alt="Cloudflare Pages"></a>
+                </div>
+                <p class="copyright">&copy; 2024 VK Demos. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+<script src="script.js"></script>
+</body>
+
+</html>

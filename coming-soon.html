@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stealth Module | VK Live</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="india-map-bg"></div>
+    <div class="scanlines"></div>
+    
+    <main class="container">
+        <a href="index.html" class="back-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Command Center
+        </a>
+
+        <div class="sub-page">
+            <div class="stealth-wrapper">
+                <div class="radar-container">
+                    <div class="radar-pulse"></div>
+                    <div class="radar-pulse"></div>
+                    <div class="radar-pulse"></div>
+                </div>
+
+                <div class="stealth-header" style="text-align: center; margin-bottom: 3rem;">
+                    <p style="color: var(--primary); letter-spacing: 0.5em; font-size: 0.8rem; margin-bottom: 1rem; opacity: 0.8;">ENCRYPTED TRANSMISSION</p>
+                    <h2 class="glitch-text" data-text="MODULE: STEALTH MODE" style="font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800;">MODULE: STEALTH MODE</h2>
+                </div>
+
+                <div class="countdown-container">
+                    <!-- Script will populate these -->
+                    <div class="countdown-item">
+                        <div id="days" class="countdown-value">00</div>
+                        <div class="countdown-label">Days</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div id="hours" class="countdown-value">00</div>
+                        <div class="countdown-label">Hours</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div id="minutes" class="countdown-value">00</div>
+                        <div class="countdown-label">Min</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div id="seconds" class="countdown-value">00</div>
+                        <div class="countdown-label">Sec</div>
+                    </div>
+                </div>
+
+                <div class="document-content" style="text-align: center; max-width: 600px; margin: 0 auto;">
+                    <p style="color: #fff; font-size: 1.1rem; margin-bottom: 2rem;">Deployment cycle initialized. This engineering module is currently operating in stealth mode across the global edge network.</p>
+                    
+                    <form class="contact-form" style="background: rgba(255,255,255,0.03); padding: 2rem; border-radius: 20px; border: 1px solid var(--glass-border);" onsubmit="event.preventDefault(); alert('Identity Authenticated. You will be notified upon deployment.');">
+                        <div class="form-group">
+                            <label style="text-align: left; display: block;">Authorize Identity for Deployment Alerts</label>
+                            <input type="email" placeholder="agent@edge.network" required style="background: rgba(0,0,0,0.3); border-color: var(--glass-border);">
+                        </div>
+                        <button type="submit" class="btn-explore" style="width: 100%; margin-top: 1rem;">Initialize Notification</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
